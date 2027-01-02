@@ -1,6 +1,6 @@
 name = "Jellyrust"
 repository = "https://github.com/duckaleuze/jellyrust"
-description = "Fast and light desktop app for the movies and shows on your Jellyfin server. Plays them with mpv instead of a web browser, with skip intro, seek bar previews and 24 themes."
+description = "Extremely fast and tiny Jellyfin client for your movies and shows. About a 5 MB download on Linux, with original quality through mpv, skip intro, seek bar previews and 24 themes."
 icon = "https://raw.githubusercontent.com/duckaleuze/jellyrust/HEAD/assets/icon.png"
 category = "productivity"
 gui = true
