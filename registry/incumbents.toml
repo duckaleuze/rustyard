@@ -1201,6 +1201,13 @@ commands = ["jellyfin"]
 apps = ["Jellyfin", "Jellyfin Server"]
 
 [[incumbent]]
+id = "jellyfin-desktop"
+name = "Jellyfin Desktop"
+aliases = ["Jellyfin Media Player", "Jellyfin desktop client"]
+commands = ["jellyfin-desktop", "jellyfinmediaplayer"]
+apps = ["Jellyfin Desktop", "Jellyfin Media Player"]
+
+[[incumbent]]
 id = "emby"
 name = "Emby Server"
 aliases = ["Emby"]

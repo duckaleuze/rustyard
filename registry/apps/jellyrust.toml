@@ -1,0 +1,18 @@
+name = "Jellyrust"
+repository = "https://github.com/duckaleuze/jellyrust"
+description = "Fast and light desktop app for the movies and shows on your Jellyfin server. Plays them with mpv instead of a web browser, with skip intro, seek bar previews and 24 themes."
+icon = "https://raw.githubusercontent.com/duckaleuze/jellyrust/HEAD/assets/icon.png"
+category = "productivity"
+gui = true
+unofficial = "Jellyfin"
+keywords = ["jellyfin client", "media player", "video player", "movies", "tv shows", "streaming", "home server", "self-hosted", "mpv", "hdr", "trickplay"]
+alternatives_to = [
+  { name = "jellyfin-desktop", relation = "partial", notes = "Covers movies, shows, home videos and music videos in original quality, with audio tracks, subtitles, favorites, Quick Connect, skip buttons and seek bar previews. Missing: music, live TV, books, photos, SyncPlay, the TV layout and the server's dashboard. It needs a Jellyfin server and is not made by the Jellyfin project. Keep Jellyfin Desktop if you use any of those.", compared_on = "linux", checked = "2027-01-02" },
+]
+
+[packages]
+homebrew-cask = "duckaleuze/tap/jellyrust"
+
+[install.linux]
+type = "appimage"
+asset_pattern = "Jellyrust-*.AppImage"
